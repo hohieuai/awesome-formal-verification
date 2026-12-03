@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/logo.svg" width="96" height="96" alt="Awesome Formal Verification">
-</p>
-
 # Awesome Formal Verification [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 
 A curated collection of formal verification tools, languages, verified systems, research papers, and learning resources for proving that software and hardware behave correctly.
