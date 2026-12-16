@@ -202,6 +202,7 @@ Automated theorem provers search for proofs without user interaction, typically 
 - [AXLE](https://axle.axiommath.ai/) - Cloud API for checking, repairing, and transforming Lean 4 proofs, with a Python client and an MCP server for AI agents (Axiom; free API key).
 - [axplorer](https://github.com/AxiomMath/axplorer) - Framework that alternates transformer training with local search to find extremal constructions in combinatorics, extending PatternBoost (Axiom).
 - [Lean4Proof](https://lean4proof.vercel.app/) - Agent that turns a math problem in plain language or a Lean theorem into a Lean 4 proof checked by Lean, with desktop, web, and command-line interfaces (by the maintainer of this list).
+- [TheoremOS](https://github.com/HuggingMath/theorem-os-harness) - Open-source (`AGPL-3.0-only`) human-in-the-loop Lean 4 research workbench and modular agent runtime (`M1–M5`) from WestlakeNLP, featuring pre-search statement fidelity review, interactive lemma steering, and zero-trust independent kernel verification (`S3`).
 
 ### Models & Results
 
