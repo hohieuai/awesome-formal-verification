@@ -105,6 +105,7 @@ Automated theorem provers search for proofs without user interaction, typically 
 | [KeY](https://key-project.org/)                                 | Deductive verifier for Java programs specified in JML                                       | Deductive (Java dynamic logic)                                          | Java                                         | Automated + interactive | Functional correctness                            |
 | [ESBMC](https://github.com/esbmc/esbmc)                         | SMT-based context-bounded model checker for single- and multi-threaded programs             | BMC                                                                     | C, C++, CUDA, Kotlin, Python, Rust, Solidity | Automated               | Counterexamples                                   |
 | [CPAchecker](https://cpachecker.sosy-lab.org/)                  | Configurable software-verification platform                                                 | Configurable program analysis (predicate abstraction, k-induction, BMC) | C                                            | Automated               | Counterexamples, correctness witnesses            |
+| [Muro](https://github.com/murolang/muro)                        | Proof-carrying programming language that erases proofs and compiles to native code          | Dependent types                                                         | C, Rust, Zig, Go, JS, V, Haskell, Lean 4, ARM asm | Proof-checked           | Verified programs                                 |
 
 ## Model Checkers
 
