@@ -10,8 +10,10 @@ retry_wait_time = 5
 # elsewhere. Timeouts are reported but do not fail the check; dead links still fail.
 accept_timeouts = true
 
-# Publisher sites that return 403 to automated clients but open normally in a browser.
-accept = ["200..=204", "403", "429"]
+# Publisher sites that return 403 to automated clients but open normally in a browser, and
+# 503 while a publisher is briefly down (Springer Nature, 2026-12-25). Dead links still fail:
+# a missing page returns 404 or 410, and a gone server fails to connect.
+accept = ["200..=204", "403", "429", "503"]
 
 # The X share intent requires a logged-in session.
 # flint.cs.yale.edu (CertiKOS) serves an incomplete certificate chain: browsers fetch the
