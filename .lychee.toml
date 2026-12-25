@@ -15,7 +15,19 @@ accept_timeouts = true
 # a missing page returns 404 or 410, and a gone server fails to connect.
 accept = ["200..=204", "403", "429", "503"]
 
-# The X share intent requires a logged-in session.
-# flint.cs.yale.edu (CertiKOS) serves an incomplete certificate chain: browsers fetch the
-# missing intermediate, but lychee rejects the certificate. Remove once the server is fixed.
-exclude = ["https://twitter.com/intent/", "https://x.com/intent/", "https://flint.cs.yale.edu/"]
+exclude = [
+  # The X share intent requires a logged-in session.
+  "https://twitter.com/intent/",
+  "https://x.com/intent/",
+  # flint.cs.yale.edu (CertiKOS) serves an incomplete certificate chain: browsers fetch the
+  # missing intermediate, but lychee rejects the certificate. Remove once the server is fixed.
+  "https://flint.cs.yale.edu/",
+  # Papers (the Research section) live in stable archives, and publisher sites often block or
+  # rate-limit automated clients, so paper links are not checked: DOI, arXiv, PDF files and
+  # the two paper pages that are neither.
+  "^https://doi\\.org/",
+  "^https://arxiv\\.org/",
+  "\\.pdf$",
+  "^https://www\\.ndss-symposium\\.org/ndss-paper/",
+  "^https://www\\.lfcs\\.inf\\.ed\\.ac\\.uk/reports/",
+]
