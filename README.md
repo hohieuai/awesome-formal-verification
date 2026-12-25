@@ -201,7 +201,7 @@ Automated theorem provers search for proofs without user interaction, typically 
 - [AutoformBot](https://github.com/facebookresearch/autoform-bot) - Multi-agent autoformalization tool, packaged as a plugin for coding assistants, that turns papers or notes into Lean 4 formalizations; used to build ATLAS (Meta).
 - [AXLE](https://axle.axiommath.ai/) - Cloud API for checking, repairing, and transforming Lean 4 proofs, with a Python client and an MCP server for AI agents (Axiom; free API key).
 - [axplorer](https://github.com/AxiomMath/axplorer) - Framework that alternates transformer training with local search to find extremal constructions in combinatorics, extending PatternBoost (Axiom).
-- [Lean4Proof](https://lean4proof.vercel.app/) - Agent that turns a math problem in plain language or a Lean theorem into a Lean 4 proof checked by Lean, with desktop, web, and command-line interfaces (by the maintainer of this list).
+- [Lean4Proof](https://www.lean4proof.app/) - Agent that turns a math problem in plain language or a Lean theorem into a Lean 4 proof checked by Lean, with desktop, web, and command-line interfaces.
 
 ### Models & Results
 
