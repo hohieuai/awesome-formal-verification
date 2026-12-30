@@ -250,6 +250,7 @@ Automated theorem provers search for proofs without user interaction, typically 
 - [Software Foundations in Coq (Pierce, OPLSS 2012)](https://www.cs.uoregon.edu/research/summerschool/summer12/curriculum.html) - Video lectures from the Oregon Programming Languages Summer School.
 - [Natural Number Game](https://adam.math.hhu.de/#/g/leanprover-community/nng4) - Browser game that teaches Lean 4 proofs by building the natural numbers from Peano's axioms.
 - [The TLA+ Video Course](https://lamport.azurewebsites.net/video/videos.html) - Video lectures on TLA+ by Leslie Lamport.
+- [Rattle Language](https://rattlelang.net/) - Unofficial tutorials, examples and comparisons for the Rattle programming language.
 
 ## Research
 
