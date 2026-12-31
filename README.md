@@ -202,6 +202,7 @@ Automated theorem provers search for proofs without user interaction, typically 
 - [AXLE](https://axle.axiommath.ai/) - Cloud API for checking, repairing, and transforming Lean 4 proofs, with a Python client and an MCP server for AI agents (Axiom; free API key).
 - [axplorer](https://github.com/AxiomMath/axplorer) - Framework that alternates transformer training with local search to find extremal constructions in combinatorics, extending PatternBoost (Axiom).
 - [Lean4Proof](https://www.lean4proof.app/) - Agent that turns a math problem in plain language or a Lean theorem into a Lean 4 proof checked by Lean, with desktop, web, and command-line interfaces.
+- [Vexil](https://github.com/l4rp7/vexil) - Zero-dependency Rust scientific verification language and BigInt proof kernel with Lean 4 export and tamper-evident preprint checks for AI agents.
 
 ### Models & Results
 
